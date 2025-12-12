@@ -1,0 +1,88 @@
+{
+    "Demons": [
+        {
+            "user": "Yann",
+            "text": "Me encanta esta cancion me hace recordar a una ex q tenia, la odio",
+            "stars": "5",
+            "date": "20\/11 2025"
+        },
+        {
+            "user": "bryan",
+            "text": "buena musica me encanta",
+            "stars": "5",
+            "date": "20\/11 2025"
+        }
+    ],
+    "b1Willhe": [
+        {
+            "user": "Yann",
+            "text": "los odio",
+            "stars": "5",
+            "date": "04\/12 2025"
+        },
+        {
+            "user": "Yann",
+            "text": "los odio",
+            "stars": "5",
+            "date": "04\/12 2025"
+        },
+        {
+            "user": "Yann",
+            "text": "los odio",
+            "stars": "5",
+            "date": "04\/12 2025"
+        },
+        {
+            "user": "Yann",
+            "text": "los odio",
+            "stars": "5",
+            "date": "04\/12 2025"
+        },
+        {
+            "user": "Yann",
+            "text": "los odio",
+            "stars": "5",
+            "date": "04\/12 2025"
+        },
+        {
+            "user": "Yann",
+            "text": "los odio",
+            "stars": "5",
+            "date": "04\/12 2025"
+        }
+    ],
+    "nvGlimpseOfUs": [
+        {
+            "user": "Yann",
+            "text": "Me encanta esta cancion es muy buena",
+            "stars": "5",
+            "date": "04\/12 2025"
+        },
+        {
+            "user": "fredi",
+            "text": "la odio",
+            "stars": "1",
+            "date": "04\/12 2025"
+        },
+        {
+            "user": "frenyelis",
+            "text": "la odio",
+            "stars": "3",
+            "date": "12\/12\/2025"
+        },
+        {
+            "user": "freddy",
+            "text": "buena cancion\r\n",
+            "stars": "5",
+            "date": "12\/12\/2025"
+        }
+    ],
+    "b1SlowDancingintheDark": [
+        {
+            "user": "freddy",
+            "text": "facil de las mejores canciones de joji \r\n",
+            "stars": "5",
+            "date": "12\/12\/2025"
+        }
+    ]
+}
